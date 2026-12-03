@@ -4,6 +4,10 @@ A browser-based visual instrument that interprets video as a changing field of p
 
 ![Machine Vision interface](public/og.png)
 
+**Live demo:** [machine-vision-seven.vercel.app](https://machine-vision-seven.vercel.app)
+
+Built by [Amir Mushich](https://amirmushich.com/?ref=gh-machine-vision). More of his builds on [amirmushich.com](https://amirmushich.com/?ref=gh-machine-vision) and [X](https://x.com/AmirMushich).
+
 ## What it does
 
 - Analyses contrast, edges, luminance and motion locally in the browser.
@@ -67,7 +71,7 @@ Issues and focused pull requests are welcome. See [CONTRIBUTING.md](CONTRIBUTING
 
 ## Author
 
-Created by [Amir Mushich](https://amirmushich.com) — creative director and AI strategist building repeatable creative workflows, tools and visual systems.
+Created by [Amir Mushich](https://amirmushich.com/?ref=gh-machine-vision) — creative director and AI strategist building repeatable creative workflows, tools and visual systems.
 
 ## License
 
